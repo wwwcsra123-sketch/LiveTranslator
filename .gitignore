@@ -1,0 +1,8 @@
+.gradle/
+**/build/
+local.properties
+node_modules/
+.next/
+out/
+*.apk
+*.aab
